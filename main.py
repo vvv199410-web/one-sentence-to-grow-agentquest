@@ -7,6 +7,7 @@ weaponizing office pettiness into daily retention.
 
 import os
 
+# Second pass: "before lunch" is the daily trigger that makes the crown recur.
 SENTENCE = (
     'Award an unskippable "Overachiever Crown" badge that loudly announces to the whole workspace whenever someone finishes a quest before lunch, weaponizing office pettiness into daily retention.'
 )
