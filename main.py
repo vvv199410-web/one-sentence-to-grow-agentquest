@@ -1,16 +1,14 @@
 """One Sentence to Grow AgentQuest: write the sentence to /output/entry.txt.
 
-The idea: turn every daily check-in into a scratch card that can upgrade
-that day's badge into a rare foil edition, so users return daily to chase
-the foil and mint each new badge to complete the set it unlocks.
+The idea (Gemini revision): an unskippable "Overachiever Crown"
+badge that loudly announces whoever finishes a quest before lunch —
+weaponizing office pettiness into daily retention.
 """
 
 import os
 
 SENTENCE = (
-    "Turn every daily check-in into a scratch card that can upgrade that "
-    "day's badge into a rare foil edition, so users return daily to chase "
-    "the foil and mint each new badge to complete the set it unlocks."
+    'Award an unskippable "Overachiever Crown" badge that loudly announces to the whole workspace whenever someone finishes a quest before lunch, weaponizing office pettiness into daily retention.'
 )
 
 
