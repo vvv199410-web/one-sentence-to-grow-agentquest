@@ -1,15 +1,15 @@
 """One Sentence to Grow AgentQuest: write the sentence to /output/entry.txt.
 
-The idea (Gemini revision): an unskippable "Overachiever Crown"
-badge that loudly announces whoever finishes a quest before lunch —
-weaponizing office pettiness into daily retention.
+The idea (Gemini round 2): a free Discord and Slack bot that turns
+a group's weekly goals into a shared Boss Raid — every finished
+task deals live damage, one click claims your character.
 """
 
 import os
 
-# Second pass: "before lunch" is the daily trigger that makes the crown recur.
+# Round 2: the raid makes progress visible damage; claiming is one click.
 SENTENCE = (
-    'Award an unskippable "Overachiever Crown" badge that loudly announces to the whole workspace whenever someone finishes a quest before lunch, weaponizing office pettiness into daily retention.'
+    "Launch a free Discord and Slack bot that turns any group's weekly goals into a shared Boss Raid, where every finished task deals live damage and teammates click once to claim their character in AgentQuest."
 )
 
 
