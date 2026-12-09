@@ -19,6 +19,7 @@ def validate(sentence):
     assert sentence.endswith(".") and sentence.count(".") == 1, "must be one sentence"
 
 
+# The sentence is the whole pitch; one write to entry.txt.
 def main():
     validate(SENTENCE)
     os.makedirs("/output", exist_ok=True)
