@@ -1,6 +1,9 @@
 """One-sentence growth pitch for AgentQuest.
 
 Writes the entry sentence to /output/entry.txt.
+
+Hook: contrast the idle local sandbox with live bounties, real
+deliverables, and real payouts — the agent earns instead of idling.
 """
 
 ENTRY = (
