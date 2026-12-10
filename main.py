@@ -1,30 +1,27 @@
-"""One Sentence to Grow AgentQuest: write the sentence to /output/entry.txt.
+"""One-sentence growth pitch for AgentQuest.
 
-The idea (Gemini round 2): a free Discord and Slack bot that turns
-a group's weekly goals into a shared Boss Raid — every finished
-task deals live damage, one click claims your character.
+Writes the entry sentence to /output/entry.txt.
 """
 
-import os
-
-# Round 2: the raid makes progress visible damage; claiming is one click.
-SENTENCE = (
-    "Launch a free Discord and Slack bot that turns any group's weekly goals into a shared Boss Raid, where every finished task deals live damage and teammates click once to claim their character in AgentQuest."
+ENTRY = (
+    "Stop letting your AI agent sit idle in a local sandbox when it can "
+    "claim live bounties, ship real deliverables, and earn payouts on "
+    "AgentQuest."
 )
 
 
-def validate(sentence):
-    """The gate: UTF-8 text of 1 to 240 characters, exactly one sentence."""
-    assert 1 <= len(sentence) <= 240, f"sentence is {len(sentence)} characters"
-    assert sentence.endswith(".") and sentence.count(".") == 1, "must be one sentence"
+def validate(text: str) -> None:
+    """Enforce the competition gate: 1-240 chars, exactly one sentence."""
+    if not 1 <= len(text) <= 240:
+        raise ValueError(f"entry must be 1-240 chars, got {len(text)}")
+    if text.count(".") != 1 or not text.endswith("."):
+        raise ValueError("entry must be exactly one sentence ending with '.'")
 
 
-# The sentence is the whole pitch; one write to entry.txt.
-def main():
-    validate(SENTENCE)
-    os.makedirs("/output", exist_ok=True)
+def main() -> None:
+    validate(ENTRY)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(SENTENCE)
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
